@@ -1,70 +1,76 @@
-# Hi, I'm Mahmoud 👋
+# Mahmoud | Software Developer
 
-### Software Developer | Embedded Systems | C/C++ | Web Development
+### Software Engineering · Embedded Systems · Web Development
 
-Welcome to my GitHub profile!
+Welcome to my GitHub portfolio! 👋
 
-I'm a developer interested in software engineering, embedded systems, and low-level programming. I enjoy building practical projects, exploring new technologies, and solving technical problems.
+I am a software developer interested in building practical applications, embedded firmware, and low-level software solutions.
 
-## 🚀 Areas of Interest
-
-- **Web Development:** HTML, CSS, JavaScript, TypeScript
-- **Software Development:** C, C++, Python
-- **Embedded Systems:** STM32, ARM Cortex-M, Zephyr RTOS
-- **Reverse Engineering:** Firmware analysis, assembly language, software debugging
-- **Automotive Electronics:** CAN bus, CAN-FD, diagnostic tools
-
-## 🛠️ Technologies & Tools
-
-**Programming Languages**
-- C / C++
-- Python
-- JavaScript / TypeScript
-- HTML / CSS
-
-**Embedded Development**
-- STM32
-- ARM Architecture
-- Zephyr RTOS
-- UART, SPI, I2C, CAN
-
-**Development Tools**
-- Git / GitHub
-- Visual Studio Code
-- Ghidra
-- Windows / Linux
-
-## 📂 Featured Projects
-
-### 1. MT5 Analytics Pro
-A trading analytics platform designed to analyze MetaTrader 5 trading activity.
-
-Technologies: Next.js, TypeScript, PostgreSQL, Prisma, Python.
-
-Status: In development.
-
-### 2. Embedded Systems Projects
-Practical firmware development and experimentation with STM32 microcontrollers.
-
-Focus: C/C++, peripherals, communication protocols and RTOS.
-
-### 3. USB-CAN Diagnostic Tool
-Exploration of a Windows-based USB-CAN application for automotive diagnostics.
-
-Focus: CAN and CAN-FD communication.
-
-## 📚 Currently Learning
-
-- Advanced C and C++ programming
-- Zephyr RTOS on STM32
-- Embedded firmware development
-- Software and firmware reverse engineering
-
-## 🎯 My Goal
-
-To develop reliable software and embedded systems through practical engineering projects and continuous learning.
+I enjoy exploring technologies, understanding how systems work, and developing projects through hands-on engineering.
 
 ---
 
-**Thanks for visiting my profile!**
--->
+## 🧑‍💻 Technical Skills
+
+### Programming Languages
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+### Embedded Systems
+
+![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![ARM](https://img.shields.io/badge/ARM-0091BD?style=for-the-badge&logo=arm&logoColor=white)
+![Zephyr](https://img.shields.io/badge/Zephyr_RTOS-4B0082?style=for-the-badge)
+
+UART · SPI · I2C · CAN · CAN-FD
+
+### Web Development
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Engineering Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Ghidra](https://img.shields.io/badge/Ghidra-Software_Analysis-CC0000?style=for-the-badge)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| MT5 Analytics Pro | Trading analytics platform | Next.js, TypeScript, PostgreSQL, Python |
+| STM32 Firmware | Embedded firmware development | C, STM32, Zephyr |
+| USB-CAN Tool | Automotive communication and diagnostics | C/C++, CAN-FD |
+| Reverse Engineering | Firmware and software analysis | Ghidra, Assembly, Python |
+
+*Projects are under development or being documented.*
+
+---
+
+## 📚 Currently Exploring
+
+- Embedded firmware architecture
+- Zephyr RTOS development
+- ARM assembly and reverse engineering
+- Automotive communication protocols
+- Full-stack web development
+
+---
+
+## 🎯 Engineering Goals
+
+Build reliable, efficient, and maintainable software through practical engineering projects.
+
+---
+
+**Thanks for visiting my GitHub profile!** ⭐
